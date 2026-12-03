@@ -163,15 +163,16 @@ public class MaquinaExpendedora {
     // Lee un número entero
     static int leerEntero(String mensaje) {
         Scanner teclado = new Scanner(System.in);
+        int entero;
 
-        System.out.print(mensaje);
+        do {
+            System.out.print(mensaje);
+            entero = teclado.nextInt();
+            if (entero <=0)
+                System.out.print("Error. Debe introducir un número entero\n");
+        } while (entero <= 0);
 
-        while (!teclado.hasNextInt()) {
-            teclado.next();
-            System.out.print("Introduce un número entero: ");
-        }
-
-        return teclado.nextInt();
+        return entero;
     }
 
     // Comprueba si la moneda es válida
