@@ -14,6 +14,19 @@ public class Vehiculo {
     String color;
     int velocidad;
 
+    // Constructor sin parámetros
+    public Vehiculo() {
+        marca = "Sin definir";
+        color = "Sin definir";
+        velocidad = 0;
+    }
+    
+    // Constructor con parámetros
+    public Vehiculo(String nombreMarca, String nombreColor) {
+        marca = nombreMarca;
+        color = nombreColor;
+        velocidad = 0;
+    }    
 
     public void frenar() {
         velocidad = 0;

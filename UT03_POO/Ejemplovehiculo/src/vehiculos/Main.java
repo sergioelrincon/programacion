@@ -26,6 +26,10 @@ public class Main {
         coche3.color = "Blanco";
         coche3.velocidad = 40;
         
+        Vehiculo coche4 = new Vehiculo();
+        
+        Vehiculo coche5 = new Vehiculo("BMW", "Negro"); 
+        
         System.out.println("ESTADO INICIAL DE LOS VEHICULOS");
         System.out.println(" ");
         System.out.println("Vehiculo 1");
